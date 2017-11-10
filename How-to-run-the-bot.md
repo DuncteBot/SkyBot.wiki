@@ -35,11 +35,9 @@ Needed entries:
 }
 ```
 
-Go [here](https://discordapp.com/developers/applications/me) and add a new application. After that click on `Create a Bot User` and copy the token and replace it in `config-template.json`.
+Go [here](https://discordapp.com/developers/applications/me) and add a new application. After that click on `Create a Bot User` and copy the token and replace it in `config.json`.
 
 In the above example you would replace `<insert your discord token here>` with the generated token by Discord.
-
-After that rename `config-template.json` to `config.json`.
 
 Then rerun
 
