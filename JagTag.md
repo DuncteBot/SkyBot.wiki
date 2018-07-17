@@ -17,20 +17,20 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `I found duncte123 and me, Merlin`
 
-~~**{nick}** - Returns the nickname of the user that ran the command<br>
-**{nick:SEARCH}** - Returns the nickname of the user found based on the given search~~
+**{nick}** - Returns the nickname of the user that ran the command<br>
+~~**{nick:SEARCH}** - Returns the nickname of the user found based on the given search~~
 > Example: `{nick:dunct} is the nickname of duncte123, and {nick} is my nickname`<br>
 > Input: `db!example`<br>
 > Output: `Danny is the nickname of duncte123, and Hourglass is my nickname`
 
-~~**{discrim}** - Returns the discriminator of the user that ran the command<br>
-**{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search~~
+**{discrim}** - Returns the discriminator of the user that ran the command<br>
+~~**{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search~~
 > Example: `duncte's discrim is {discrim:dunct}, but mine is {discrim}`<br>
 > Input: `db!example`<br>
 > Output: `duncte's discrim is 1245, but mine is 1337`
 
-~~**{avatar}** - Returns the url of the avatar of the user that ran the command<br>
-**{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search~~
+**{avatar}** - Returns the url of the avatar of the user that ran the command<br>
+~~**{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search~~
 > Example: `My avatar: {avatar}`<br>
 > Input: `db!example`<br>
 > Output: `My avatar: http://website.com/image.png`
@@ -40,7 +40,7 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `The account was created Mon, 9 Nov 2015 06:02:16 GMT`
 
-~~**{userid}** - Returns the id of the user running the command~~
+**{userid}** - Returns the id of the user running the command
 > Example: `My id is {userid}`<br>
 > Input: `db!example`<br>
 > Output: `My id is 191231307290771456`
@@ -50,32 +50,32 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `Ping me @duncte123`
 
-~~**{server}** - Returns the name of the server~~
+**{server}** - Returns the name of the server
 > Example: `Welcome to {server}!`<br>
 > Input: `db!example`<br>
 > Output: `Welcome to DuncteBot Team & Support!`
 
-~~**{serverid}** - Returns the ID of the server~~
+**{serverid}** - Returns the ID of the server
 > Example: `This server's ID is {serverid}`<br>
 > Input: `db!example`<br>
 > Output: `This server's ID is 191245668617158656`
 
-~~**{servercount}** - Returns the number of members on the server~~
+**{servercount}** - Returns the number of members on the server
 > Example: `There's {servercount} members`<br>
 > Input: `db!example`<br>
 > Output: `There's 1931 members`
 
-~~**{servericon}** - Returns the icon url of the server~~
+**{servericon}** - Returns the icon url of the server
 > Example: `Icon: {servericon}`<br>
 > Input: `db!example`<br>
 > Output: `Icon: http://website.com/icon.png`
 
-**{channel}** - Returns the name of the current channel
+**{channel}** - Returns the mention of the current channel
 > Example: `This is {channel}`<br>
 > Input: `db!example`<br>
 > Output: `This is #testing`
 
-~~**{channelid}** - Returns the id of the current channel~~
+**{channelid}** - Returns the id of the current channel
 > Example: `This channel ID is {channelid}`<br>
 > Input: `db!example`<br>
 > Output: `This channel ID is 147698606739161088`
@@ -83,17 +83,17 @@ Please note that crossed out methods are not available yet.
 **{randuser}** - Returns the name of a random user on the server
 > Example: `Send a message to {randuser} please`<br>
 > Input: `db!example`<br>
-> Output: `Send a message to Pointy please`
+> Output: `Send a message to Xamtheking please`
 
-~~**{randonline}** - Returns the name of a random online user on the server~~
+**{randonline}** - Returns the name of a random online user on the server
 > Example: `Hey look! {randonline} is online!`<br>
 > Input: `db!example`<br>
-> Output: `Hey look! Fi is online!`
+> Output: `Hey look! Sikor is online!`
 
-~~**{randchannel}** - Returns the name of a random channel on the server~~
-> Example: `Lets see what's going on in #{randchannel}`<br>
+**{randchannel}** - Returns the mention of a random channel on the server
+> Example: `Lets see what's going on in {randchannel}`<br>
 > Input: `db!example`<br>
-> Output: `Let's see what's going on in #support`
+> Output: `Let's see what's going on in support`
 
 ## Arguments
 Arguments deal with input that is provided when the jagtag code is run. For example, when using a command, users can provide input to the command (after the name) and this input is provided as arguments.<br><br>
