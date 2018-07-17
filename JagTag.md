@@ -8,14 +8,14 @@ The custom commands feature utilizes JagTag notation. JagTag is a text-processin
 * [Variables Methods](#variables)
 
 ## Discord
-These methods deal with Discord entities, like users, channels, etc.
+These methods deal with Discord entities, like users, channels, etc.<br>
 Please note that crossed out methods are not available yet.
 
 **{user}** - Returns the name of the user that ran the command<br>
 ~~**{user:SEARCH}** - Returns the name of the user found based on the given search~~
 > Example: `I found {user:dunct} and me, {user}`<br>
 > Input: `db!example`<br>
-> Output: `I found duncte123 and me, Sanduhr32`
+> Output: `I found duncte123 and me, Merlin`
 
 ~~**{nick}** - Returns the nickname of the user that ran the command<br>
 **{nick:SEARCH}** - Returns the nickname of the user found based on the given search~~
