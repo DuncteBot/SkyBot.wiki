@@ -85,15 +85,25 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `Send a message to Xamtheking please`
 
+**{randatuser}** - Returns the mention of a random user on the server
+> Example: `Send a message to {randatuser} please`<br>
+> Input: `db!example`<br>
+> Output: `Send a message to @DavianFlight please`
+
 **{randonline}** - Returns the name of a random online user on the server
 > Example: `Hey look! {randonline} is online!`<br>
 > Input: `db!example`<br>
 > Output: `Hey look! Sikor is online!`
 
+**{randatonline}** - Returns the mention of a random online user on the server
+> Example: `Hey look! {randatonline} is online!`<br>
+> Input: `db!example`<br>
+> Output: `Hey look! @Noooope is online!`
+
 **{randchannel}** - Returns the mention of a random channel on the server
 > Example: `Lets see what's going on in {randchannel}`<br>
 > Input: `db!example`<br>
-> Output: `Let's see what's going on in support`
+> Output: `Let's see what's going on in #support`
 
 ## Arguments
 Arguments deal with input that is provided when the jagtag code is run. For example, when using a command, users can provide input to the command (after the name) and this input is provided as arguments.<br><br>
