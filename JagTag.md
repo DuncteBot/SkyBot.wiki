@@ -12,33 +12,35 @@ These methods deal with Discord entities, like users, channels, etc.<br>
 Please note that crossed out methods are not available yet.
 
 **{user}** - Returns the name of the user that ran the command<br>
-~~**{user:SEARCH}** - Returns the name of the user found based on the given search~~
+**{user:SEARCH}** - Returns the name of the user found based on the given search
 > Example: `I found {user:dunct} and me, {user}`<br>
 > Input: `db!example`<br>
 > Output: `I found duncte123 and me, Merlin`
 
 **{nick}** - Returns the nickname of the user that ran the command<br>
-~~**{nick:SEARCH}** - Returns the nickname of the user found based on the given search~~
+**{nick:SEARCH}** - Returns the nickname of the user found based on the given search
 > Example: `{nick:dunct} is the nickname of duncte123, and {nick} is my nickname`<br>
 > Input: `db!example`<br>
 > Output: `Danny is the nickname of duncte123, and Hourglass is my nickname`
 
 **{discrim}** - Returns the discriminator of the user that ran the command<br>
-~~**{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search~~
+**{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search
 > Example: `duncte's discrim is {discrim:dunct}, but mine is {discrim}`<br>
 > Input: `db!example`<br>
 > Output: `duncte's discrim is 1245, but mine is 1337`
 
 **{avatar}** - Returns the url of the avatar of the user that ran the command<br>
-~~**{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search~~
+**{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search
 > Example: `My avatar: {avatar}`<br>
 > Input: `db!example`<br>
 > Output: `My avatar: http://website.com/image.png`
 
-~~**{creation:ENTITY ID}** - Returns the creation time of an entity based on its ID~~
+**{creation:ENTITY ID}** - Returns the creation time of an entity based on its ID
 > Example: `The account was created {creation:113156185389092864}`<br>
+> Example 2: `My account was created {creation:{userid}}`<br>
 > Input: `db!example`<br>
 > Output: `The account was created Mon, 9 Nov 2015 06:02:16 GMT`
+> Output 2: `My account was created Sat, 11 Jun 2016 16:44:56 GMT`
 
 **{userid}** - Returns the id of the user running the command
 > Example: `My id is {userid}`<br>
