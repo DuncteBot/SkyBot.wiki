@@ -1,4 +1,4 @@
-The custom commands feature utilizes JagTag notation. JagTag is a text-processing language that can be customized for different applications. For full documentation on the JagTag java library, check out the [repository](https://github.com/jagrosh/JagTag). Please check out the documentation on methods available in DuncteBot here, as well as the [examples](JagTag#examples) below!
+The custom commands feature and the join/leave messges utilize JagTag notation. JagTag is a text-processing language that can be customized for different applications. For full documentation on the JagTag java library, check out the [repository](https://github.com/jagrosh/JagTag). Please check out the documentation on methods available in DuncteBot here, as well as the [examples](JagTag#examples) below!
 # Methods
 * [Discord Methods](#discord)
 * [Arguments Methods](#arguments)
