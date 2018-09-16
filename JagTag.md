@@ -241,7 +241,7 @@ String methods are used for text manipulation
 > Output: `Co`
 
 **{oneline:TEXT}** - Condenses all whitespace (including newlines) to simple spaces
-> Example: `Whoa  ​ ​ ​ this is ​ ​ ​ ​ ​ a lot of space`<br>
+> Example: `{oneline:Whoa  ​ ​ ​ this is ​ ​ ​ ​ ​ a lot of space}`<br>
 > Input: `db!example`<br>
 > Output: `Whoa this is a lot of space`
 
