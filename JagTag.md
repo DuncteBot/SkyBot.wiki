@@ -74,15 +74,15 @@ Please note that crossed out methods are not available yet.
 
 **{channel}** - Returns the mention of the current channel<br>
 **{channel:SEARCH}** - Returns the mention of a channel based on the search
-> Example: `This is {channel}`<br>
+> Example: `This is {channel} and we also have {channel:gener}`<br>
 > Input: `db!example`<br>
-> Output: `This is #testing`
+> Output: `This is #testing and we also have #general`
 
 **{channelid}** - Returns the id of the current channel<br>
 **{channelid:SEARCH}** - Returns the id of a channel based on the search
-> Example: `This channel ID is {channelid}`<br>
+> Example: `This channel ID is {channelid}, the id of #meme-miners is {channelid:meme}`<br>
 > Input: `db!example`<br>
-> Output: `This channel ID is 147698606739161088`
+> Output: `This channel ID is 411484591078244352, the id of #meme-miners is 360324967331659776`
 
 **{randuser}** - Returns the name of a random user on the server
 > Example: `Send a message to {randuser} please`<br>
@@ -110,7 +110,7 @@ Please note that crossed out methods are not available yet.
 > Output: `Let's see what's going on in #support`
 
 ## Arguments
-Arguments deal with input that is provided when the jagtag code is run. For example, when using a command, users can provide input to the command (after the name) and this input is provided as arguments.<br><br>
+Arguments deal with input that is provided when the JagTag code is run. For example, when using a command, users can provide input to the command (after the name) and this input is provided as arguments.<br><br>
 
 **{args}** - Any additional text that is passed in
 > Example: `You said "{args}".`<br>
@@ -243,7 +243,7 @@ String methods are used for text manipulation
 > Output: `Co`
 
 **{oneline:TEXT}** - Condenses all whitespace (including newlines) to simple spaces
-> Example: `{oneline:Whoa  ​ ​ ​ this is ​ ​ ​ ​ ​ a lot of space}`<br>
+> Example: `{oneline:Whoa   ​ ​ this is ​ ​ ​ ​ ​ a lot of space}`<br>
 > Input: `db!example`<br>
 > Output: `Whoa this is a lot of space`
 
