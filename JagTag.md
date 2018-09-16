@@ -72,12 +72,14 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `Icon: http://website.com/icon.png`
 
-**{channel}** - Returns the mention of the current channel
+**{channel}** - Returns the mention of the current channel<br>
+**{channel:SEARCH}** - Returns the mention of a channel based on the search
 > Example: `This is {channel}`<br>
 > Input: `db!example`<br>
 > Output: `This is #testing`
 
-**{channelid}** - Returns the id of the current channel
+**{channelid}** - Returns the id of the current channel<br>
+**{channelid:SEARCH}** - Returns the id of a channel based on the search
 > Example: `This channel ID is {channelid}`<br>
 > Input: `db!example`<br>
 > Output: `This channel ID is 147698606739161088`
