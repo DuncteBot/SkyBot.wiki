@@ -17,6 +17,12 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `I found duncte123 and me, Merlin`
 
+**{usertag}** - Returns the tag of the user that ran the command<br>
+**{usertag:SEARCH}** - Returns the tag of the user found based on the given search
+> Example: `I found {usertag:ramid} and me, {usertag}`<br>
+> Input: `db!example`<br>
+> Output: `I found ramidzkh#4814 and me, IWS_Mello#2815`
+
 **{nick}** - Returns the nickname of the user that ran the command<br>
 **{nick:SEARCH}** - Returns the nickname of the user found based on the given search
 > Example: `{nick:dunct} is the nickname of duncte123, and {nick} is my nickname`<br>
