@@ -1,4 +1,4 @@
-Below you will find a list of what the available profanity types mean.
+Below you will find a list of what the available profanity types mean. (partially copy-pasted from [Perspective api][perspective_link]
 
 Note: Not all types may be available in the bot.
 
@@ -11,3 +11,5 @@ Note: Not all types may be available in the bot.
 | `Profanity (experimental)` | Swear words, curse words, or other obscene or profane language. | en |
 | `Sexually Explicit  (experimental)` | Contains references to sexual acts, body parts, or other lewd content. | en |
 |`Filtration (experimental)` | Pickup lines, complimenting appearance, subtle sexual innuendos, etc. | en |
+
+[perspective_link]: https://github.com/conversationai/perspectiveapi/blob/master/2-api/models.md#all-model-types
