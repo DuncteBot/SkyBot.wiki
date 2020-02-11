@@ -6,3 +6,6 @@ You will need to compile a custom jar, DuncteBot is designed to run off a Larave
 # Setting Up
 Once you've got a jar compiled you will need to write some code to deserialize the config using the Jackson library (good luck).<br>
 Once you've done that you are good to go. Enjoy your self-hosted DuncteBot.
+
+# More info
+For more information, you can read this old revision of the wiki page [/SkyBot/wiki/Self-Hosting](https://github.com/DuncteBot/SkyBot/wiki/How-to-run-the-bot/1760d4d911bcf4c3bc7a128ed80296b2f3cdd106)
