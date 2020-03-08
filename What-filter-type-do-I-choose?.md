@@ -12,4 +12,4 @@ Note: Not all types may be available in the bot.
 | `Sexually Explicit  (experimental)` | Contains references to sexual acts, body parts, or other lewd content. | en |
 |`Filtration (experimental)` | Pickup lines, complimenting appearance, subtle sexual innuendos, etc. | en |
 
-[perspective_link]: https://github.com/conversationai/perspectiveapi/blob/master/2-api/models.md#all-model-types
+[perspective_link]: https://github.com/conversationai/perspectiveapi/blob/master/2-api/models.md#all-attribute-types
