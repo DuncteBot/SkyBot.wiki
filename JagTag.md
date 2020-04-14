@@ -100,12 +100,14 @@ Please note that crossed out methods are not available yet.
 > Input: `db!example`<br>
 > Output: `Send a message to @DavianFlight please`
 
-**{randonline}** - Returns the name of a random online user on the server
+~~**{randonline}** - Returns the name of a random online user on the server~~
+Removed due to changes in the discord api
 > Example: `Hey look! {randonline} is online!`<br>
 > Input: `db!example`<br>
 > Output: `Hey look! Sikor is online!`
 
-**{randatonline}** - Returns the mention of a random online user on the server
+~~**{randatonline}** - Returns the mention of a random online user on the server~~
+Removed due to changes in the discord api
 > Example: `Hey look! {randatonline} is online!`<br>
 > Input: `db!example`<br>
 > Output: `Hey look! @Noooope is online!`
